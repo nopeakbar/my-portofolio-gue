@@ -681,20 +681,23 @@ export default function Portfolio() {
                           href="/projects/anyflow-board-service"
                           className="hover:underline focus:outline-none"
                         >
-                          Anyflow Board API Migration
-                          <span className="inline-block ml-1 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">→</span>
+                          Anyflow Board API{" "}
+                          <span className="whitespace-nowrap">
+                            Migration
+                            <span className="inline-block ml-1 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">→</span>
+                          </span>
                         </Link>
                       </h4>
                       <div className="shrink-0 flex flex-col items-end gap-1 pt-0.5">
-                        <div className="h-4 flex items-center justify-end">
+                        <div className="h-6 flex items-center justify-end">
                           <img
-                            src="/logo/berijalan.png"
-                            alt="berijalan"
-                            title="berijalan"
-                            className="h-3.5 sm:h-4 w-auto max-w-[82px] object-contain object-right opacity-85 group-hover:opacity-100 transition-opacity"
+                            src="/logo/anyflow.png"
+                            alt="Anyflow"
+                            title="Anyflow (berijalan)"
+                            className="h-4 sm:h-[19px] w-auto max-w-[88px] object-contain object-right opacity-90 group-hover:opacity-100 transition-opacity"
                           />
                         </div>
-                        <span className="text-[11px] font-mono text-zinc-400 block whitespace-nowrap">Nov – Dec 2026</span>
+                        <span className="text-[11px] font-mono text-zinc-400 block whitespace-nowrap">Nov–Dec 2026</span>
                       </div>
                     </div>
 
@@ -726,17 +729,20 @@ export default function Portfolio() {
                           href="/projects/anythink"
                           className="hover:underline focus:outline-none"
                         >
-                          Anythink Full-Stack Migration
-                          <span className="inline-block ml-1 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">→</span>
+                          Anythink Full-Stack{" "}
+                          <span className="whitespace-nowrap">
+                            Migration
+                            <span className="inline-block ml-1 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">→</span>
+                          </span>
                         </Link>
                       </h4>
                       <div className="shrink-0 flex flex-col items-end gap-1 pt-0.5">
-                        <div className="h-4 flex items-center justify-end">
+                        <div className="h-6 flex items-center justify-end">
                           <img
-                            src="/logo/berijalan.png"
-                            alt="berijalan"
-                            title="berijalan"
-                            className="h-3.5 sm:h-4 w-auto max-w-[82px] object-contain object-right opacity-85 group-hover:opacity-100 transition-opacity"
+                            src="/logo/anythink.svg"
+                            alt="Anythink"
+                            title="Anythink (berijalan)"
+                            className="h-5 sm:h-[23px] w-auto max-w-[100px] object-contain object-right opacity-90 group-hover:opacity-100 transition-opacity"
                           />
                         </div>
                         <span className="text-[11px] font-mono text-zinc-400 block whitespace-nowrap">Oct 2026</span>
@@ -859,7 +865,14 @@ export default function Portfolio() {
                         </Link>
                       </h4>
                       <div className="shrink-0 flex flex-col items-end gap-1 pt-0.5">
-                        <span className="h-4 flex items-center justify-end text-[11px] font-medium text-zinc-500">Personal</span>
+                        <div className="h-6 flex items-center justify-end">
+                          <img
+                            src="/logo/bandha.png"
+                            alt="Bandha"
+                            title="Bandha (Personal Project)"
+                            className="h-6 w-6 rounded-md object-cover opacity-90 group-hover:opacity-100 transition-opacity shadow-2xs"
+                          />
+                        </div>
                         <span className="text-[11px] font-mono text-zinc-400 block whitespace-nowrap">Sep 2026</span>
                       </div>
                     </div>
