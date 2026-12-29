@@ -227,6 +227,10 @@ export default function Portfolio() {
       scope: "Contributing to the full-stack modernization and architectural security hardening of Anythink (Astra Credit Companies), while previously engineering cost-efficient generative AI middleware during the enterprise bootcamp track.",
       bullets: [
         {
+          title: "Legacy Workflow Migration (Anyflow 2.0)",
+          desc: "Migrated 16 legacy Laravel Board Approval APIs into a standalone Fastify v5 + Kysely service over isolated PostgreSQL tables (trn_board_*), reaching 1,858 req/s vs 132 req/s (~14.1×) and 5× lower idle RAM versus Spring Boot JPA with zero frontend rewrites."
+        },
+        {
           title: "Full-Stack Modernization",
           desc: "Migrated legacy monolithic Laravel services into an Express.js backend and Next.js client, enabling high-throughput async processing and Server-Sent Events (SSE) token streaming."
         },
@@ -668,7 +672,51 @@ export default function Portfolio() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 
-                {/* CARD 1: ANYTHINK MIGRATION */}
+                {/* CARD 1: ANYFLOW BOARD API MIGRATION */}
+                <article className="group bg-white border border-zinc-200/90 rounded-xl p-5 sm:p-6 shadow-sm hover:border-zinc-300 transition-all flex flex-col justify-between">
+                  <div>
+                    <div className="flex items-start justify-between gap-2 mb-1">
+                      <h4 className="text-base sm:text-lg font-bold text-zinc-900 group-hover:text-zinc-950 transition-colors leading-snug">
+                        <Link
+                          href="/projects/anyflow-board-service"
+                          className="hover:underline focus:outline-none"
+                        >
+                          Anyflow Board API Migration
+                          <span className="inline-block ml-1 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">→</span>
+                        </Link>
+                      </h4>
+                      <div className="shrink-0 flex flex-col items-end gap-1 pt-0.5">
+                        <div className="h-4 flex items-center justify-end">
+                          <img
+                            src="/logo/berijalan.png"
+                            alt="berijalan"
+                            title="berijalan"
+                            className="h-3.5 sm:h-4 w-auto max-w-[82px] object-contain object-right opacity-85 group-hover:opacity-100 transition-opacity"
+                          />
+                        </div>
+                        <span className="text-[11px] font-mono text-zinc-400 block whitespace-nowrap">Nov – Dec 2026</span>
+                      </div>
+                    </div>
+
+                    <span className="block text-[10px] font-mono font-bold tracking-wider uppercase text-zinc-500 mb-3">
+                      BACKEND MIGRATION &amp; API SECURITY
+                    </span>
+
+                    <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed mb-3">
+                      Migrated 16 legacy Laravel Board Approval endpoints into an isolated Fastify v5 + Kysely service with zero frontend code changes.
+                    </p>
+
+                    <p className="text-xs sm:text-sm font-medium text-zinc-900 leading-relaxed">
+                      Hit 1,858 req/s vs 132 req/s (~14.1×) and 5× lower idle RAM against Spring Boot JPA in local PG 16 benchmarks.
+                    </p>
+                  </div>
+
+                  <div className="pt-4 mt-4 border-t border-zinc-100 text-[11px] font-mono text-zinc-400 leading-relaxed">
+                    Fastify v5 · TypeScript · Kysely · PostgreSQL · Redis Lua · MinIO/S3
+                  </div>
+                </article>
+
+                {/* CARD 2: ANYTHINK MIGRATION */}
                 <article className="group bg-white border border-zinc-200/90 rounded-xl p-5 sm:p-6 shadow-sm hover:border-zinc-300 transition-all flex flex-col justify-between">
                   <div>
                     {/* Top Header: Title & Company/Date */}
@@ -676,14 +724,22 @@ export default function Portfolio() {
                       <h4 className="text-base sm:text-lg font-bold text-zinc-900 group-hover:text-zinc-950 transition-colors leading-snug">
                         <Link
                           href="/projects/anythink"
-                          className="hover:underline focus:outline-none flex items-center gap-1.5"
+                          className="hover:underline focus:outline-none"
                         >
-                          Anythink Full-Stack Migration <span className="inline-block transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">→</span>
+                          Anythink Full-Stack Migration
+                          <span className="inline-block ml-1 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">→</span>
                         </Link>
                       </h4>
-                      <div className="text-right shrink-0">
-                        <span className="text-[11px] font-medium text-zinc-500 block">berijalan</span>
-                        <span className="text-[11px] font-mono text-zinc-400 block">Oct 2026</span>
+                      <div className="shrink-0 flex flex-col items-end gap-1 pt-0.5">
+                        <div className="h-4 flex items-center justify-end">
+                          <img
+                            src="/logo/berijalan.png"
+                            alt="berijalan"
+                            title="berijalan"
+                            className="h-3.5 sm:h-4 w-auto max-w-[82px] object-contain object-right opacity-85 group-hover:opacity-100 transition-opacity"
+                          />
+                        </div>
+                        <span className="text-[11px] font-mono text-zinc-400 block whitespace-nowrap">Oct 2026</span>
                       </div>
                     </div>
 
@@ -715,14 +771,22 @@ export default function Portfolio() {
                       <h4 className="text-base sm:text-lg font-bold text-zinc-900 group-hover:text-zinc-950 transition-colors leading-snug">
                         <Link
                           href="/projects/ai-finops"
-                          className="hover:underline focus:outline-none flex items-center gap-1.5"
+                          className="hover:underline focus:outline-none"
                         >
-                          AI FinOps Gateway <span className="inline-block transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">→</span>
+                          AI FinOps Gateway
+                          <span className="inline-block ml-1 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">→</span>
                         </Link>
                       </h4>
-                      <div className="text-right shrink-0">
-                        <span className="text-[11px] font-medium text-zinc-500 block">berijalan</span>
-                        <span className="text-[11px] font-mono text-zinc-400 block">Oct 2026</span>
+                      <div className="shrink-0 flex flex-col items-end gap-1 pt-0.5">
+                        <div className="h-4 flex items-center justify-end">
+                          <img
+                            src="/logo/berijalan.png"
+                            alt="berijalan"
+                            title="berijalan"
+                            className="h-3.5 sm:h-4 w-auto max-w-[82px] object-contain object-right opacity-85 group-hover:opacity-100 transition-opacity"
+                          />
+                        </div>
+                        <span className="text-[11px] font-mono text-zinc-400 block whitespace-nowrap">Oct 2026</span>
                       </div>
                     </div>
 
@@ -751,14 +815,15 @@ export default function Portfolio() {
                       <h4 className="text-base sm:text-lg font-bold text-zinc-900 group-hover:text-zinc-950 transition-colors leading-snug">
                         <Link
                           href="/projects/sentra-safequery"
-                          className="hover:underline focus:outline-none flex items-center gap-1.5"
+                          className="hover:underline focus:outline-none"
                         >
-                          Sentra-SafeQuery <span className="inline-block transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">→</span>
+                          Sentra-SafeQuery
+                          <span className="inline-block ml-1 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">→</span>
                         </Link>
                       </h4>
-                      <div className="text-right shrink-0">
-                        <span className="text-[11px] font-medium text-zinc-500 block">Personal</span>
-                        <span className="text-[11px] font-mono text-zinc-400 block">Oct 2026</span>
+                      <div className="shrink-0 flex flex-col items-end gap-1 pt-0.5">
+                        <span className="h-4 flex items-center justify-end text-[11px] font-medium text-zinc-500">Personal</span>
+                        <span className="text-[11px] font-mono text-zinc-400 block whitespace-nowrap">Oct 2026</span>
                       </div>
                     </div>
 
@@ -787,14 +852,15 @@ export default function Portfolio() {
                       <h4 className="text-base sm:text-lg font-bold text-zinc-900 group-hover:text-zinc-950 transition-colors leading-snug">
                         <Link
                           href="/projects/bandha"
-                          className="hover:underline focus:outline-none flex items-center gap-1.5"
+                          className="hover:underline focus:outline-none"
                         >
-                          Bandha: Multi-Modal AI Finance <span className="inline-block transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">→</span>
+                          Bandha: Multi-Modal AI Finance
+                          <span className="inline-block ml-1 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">→</span>
                         </Link>
                       </h4>
-                      <div className="text-right shrink-0">
-                        <span className="text-[11px] font-medium text-zinc-500 block">Personal</span>
-                        <span className="text-[11px] font-mono text-zinc-400 block">Sep 2026</span>
+                      <div className="shrink-0 flex flex-col items-end gap-1 pt-0.5">
+                        <span className="h-4 flex items-center justify-end text-[11px] font-medium text-zinc-500">Personal</span>
+                        <span className="text-[11px] font-mono text-zinc-400 block whitespace-nowrap">Sep 2026</span>
                       </div>
                     </div>
 
@@ -827,12 +893,20 @@ export default function Portfolio() {
                           rel="noopener noreferrer"
                           className="hover:underline focus:outline-none"
                         >
-                          NVIDIA Stock Bi-LSTM <span className="inline-block transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">→</span>
+                          NVIDIA Stock Bi-LSTM
+                          <span className="inline-block ml-1 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5">→</span>
                         </a>
                       </h4>
-                      <div className="text-right shrink-0">
-                        <span className="text-[11px] font-medium text-zinc-500 block">UPNYK</span>
-                        <span className="text-[11px] font-mono text-zinc-400 block">Feb 2026</span>
+                      <div className="shrink-0 flex flex-col items-end gap-1 pt-0.5">
+                        <div className="h-4 flex items-center justify-end">
+                          <img
+                            src="/logo/upn.png"
+                            alt="UPN Veteran Yogyakarta"
+                            title="UPN Veteran Yogyakarta"
+                            className="h-5 sm:h-[22px] w-auto max-w-[64px] object-contain object-right opacity-85 group-hover:opacity-100 transition-opacity"
+                          />
+                        </div>
+                        <span className="text-[11px] font-mono text-zinc-400 block whitespace-nowrap">Feb 2026</span>
                       </div>
                     </div>
 
